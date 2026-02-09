@@ -55,7 +55,7 @@ const Index = () => {
             </div>
             <div>
               <h1 className="text-2xl font-bold text-foreground">GlobalPath Agent</h1>
-              <p className="text-sm text-muted-foreground">智能出国规划助理</p>
+              <p className="text-sm text-muted-foreground">全球低成本出国路径专家 - 信息置信度最高的规划方案</p>
             </div>
           </div>
         </div>

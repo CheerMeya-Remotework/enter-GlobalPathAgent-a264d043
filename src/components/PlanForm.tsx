@@ -53,9 +53,9 @@ export const PlanForm = ({ onGenerate, isLoading }: PlanFormProps) => {
   return (
     <Card className="h-full border-border/40 shadow-lg flex flex-col">
       <CardHeader className="space-y-2">
-        <CardTitle className="text-2xl font-bold text-foreground">学生信息</CardTitle>
+        <CardTitle className="text-2xl font-bold text-foreground">用户档案</CardTitle>
         <CardDescription className="text-muted-foreground">
-          请详细填写您的信息，以便生成更精准的规划方案
+          填写详细信息，获取基于官方数据的低成本出国路径
         </CardDescription>
       </CardHeader>
       <CardContent className="flex-1 overflow-hidden">

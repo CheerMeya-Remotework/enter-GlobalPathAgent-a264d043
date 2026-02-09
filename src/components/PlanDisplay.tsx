@@ -96,7 +96,7 @@ export const PlanDisplay = ({ plan, isLoading }: PlanDisplayProps) => {
       <CardHeader className="space-y-2 pb-4">
         <CardTitle className="text-2xl font-bold text-foreground flex items-center gap-2">
           <FileText className="h-6 w-6 text-primary" />
-          AI 规划方案
+          出国路径方案
         </CardTitle>
       </CardHeader>
       <CardContent className="flex-1 overflow-hidden pb-6">
@@ -112,7 +112,7 @@ export const PlanDisplay = ({ plan, isLoading }: PlanDisplayProps) => {
                 <div className="h-4 bg-muted rounded w-full"></div>
                 <div className="h-4 bg-muted rounded w-4/5"></div>
               </div>
-              <p className="text-muted-foreground text-sm mt-4">AI 正在深度分析，生成个性化方案...</p>
+              <p className="text-muted-foreground text-sm mt-4">正在分析官方数据，生成低成本路径方案...</p>
             </div>
           ) : plan ? (
             <div className="prose prose-sm max-w-none">
@@ -124,10 +124,10 @@ export const PlanDisplay = ({ plan, isLoading }: PlanDisplayProps) => {
                 <FileText className="h-8 w-8 text-primary" />
               </div>
               <p className="text-muted-foreground text-lg font-medium">
-                请填写左侧表单
+                请填写左侧档案
               </p>
               <p className="text-muted-foreground text-sm max-w-md">
-                填写详细信息后，AI 将为您生成包含具体院校、费用预算、时间规划的专业方案
+                基于官方数据源，生成包含路径描述、总费用、时间节点、风险预警的专业方案
               </p>
             </div>
           )}
