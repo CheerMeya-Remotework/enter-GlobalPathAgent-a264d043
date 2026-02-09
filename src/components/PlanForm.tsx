@@ -76,6 +76,7 @@ export const PlanForm = ({ onGenerate, isLoading }: PlanFormProps) => {
                   <SelectItem value="澳大利亚">澳大利亚</SelectItem>
                   <SelectItem value="新西兰">新西兰</SelectItem>
                   <SelectItem value="新加坡">新加坡</SelectItem>
+                  <SelectItem value="马来西亚">马来西亚</SelectItem>
                   <SelectItem value="香港">香港</SelectItem>
                   <SelectItem value="日本">日本</SelectItem>
                   <SelectItem value="韩国">韩国</SelectItem>
