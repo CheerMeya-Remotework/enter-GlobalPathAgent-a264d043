@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { PlanForm } from '@/components/PlanForm';
+import { PlanForm, StudentInfo } from '@/components/PlanForm';
 import { PlanDisplay } from '@/components/PlanDisplay';
 import { supabase } from '@/integrations/supabase/client';
 import { useToast } from '@/hooks/use-toast';
@@ -10,7 +10,7 @@ const Index = () => {
   const [isLoading, setIsLoading] = useState(false);
   const { toast } = useToast();
 
-  const handleGeneratePlan = async (data: { budget: string; education: string; language: string }) => {
+  const handleGeneratePlan = async (data: StudentInfo) => {
     setIsLoading(true);
     setPlan(null);
 
